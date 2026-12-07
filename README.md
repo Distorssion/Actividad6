@@ -5,7 +5,7 @@
 - **Nombre completo del docente**: Walter Hugo Arboleda Mazo
 
 ### Uso
-- La carpeta "Actividad6" contiene el código de cada ejercicio separado según las clases de cada ejercicio
+- La carpeta "Actividad6" contiene el código del ejercicio y el archivo friendsContact.txt
 - El archivo de Python "main.py" funciona como ejecutable(.exe) en un entorno como vscode 
 
 ---
